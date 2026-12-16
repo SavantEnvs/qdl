@@ -1,0 +1,9 @@
+project: savantenvs/qdl
+target: sahara_ramdump
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sahara_ramdump/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sahara_ramdump
+    libfuzzer: true
+    timeout: 5

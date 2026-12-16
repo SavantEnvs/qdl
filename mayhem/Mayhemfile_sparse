@@ -1,0 +1,9 @@
+project: savantenvs/qdl
+target: sparse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sparse/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sparse
+    libfuzzer: true
+    timeout: 5

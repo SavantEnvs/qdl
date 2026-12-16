@@ -1,0 +1,9 @@
+project: savantenvs/qdl
+target: xml_loaders
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/xml_loaders/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_xml_loaders
+    libfuzzer: true
+    timeout: 5

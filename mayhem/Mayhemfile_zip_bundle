@@ -1,0 +1,9 @@
+project: savantenvs/qdl
+target: zip_bundle
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/zip_bundle/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_zip_bundle
+    libfuzzer: true
+    timeout: 5

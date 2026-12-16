@@ -1,0 +1,9 @@
+project: savantenvs/qdl
+target: programmer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/programmer/testsuite
+cmds:
+  - cmd: /mayhem/build/afl/qdl create-sahara-archive out.cpio @@
+    afl: true
+    timeout: 5

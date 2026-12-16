@@ -1,0 +1,9 @@
+project: savantenvs/qdl
+target: firehose_block
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/firehose_block/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_firehose_block
+    libfuzzer: true
+    timeout: 5

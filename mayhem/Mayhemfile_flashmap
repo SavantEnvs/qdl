@@ -1,0 +1,9 @@
+project: savantenvs/qdl
+target: flashmap
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/flashmap/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_flashmap
+    libfuzzer: true
+    timeout: 5

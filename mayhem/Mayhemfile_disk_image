@@ -1,0 +1,9 @@
+project: savantenvs/qdl
+target: disk_image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/disk_image/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_disk_image
+    libfuzzer: true
+    timeout: 5
